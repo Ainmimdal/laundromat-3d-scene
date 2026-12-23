@@ -20,7 +20,7 @@ Open `Master Scene.blend`. (`Master Scene - messy version.blend` is an earlier t
 | Imad | Sofea | Izzah |
 | --- | --- | --- |
 | washer | card_reader (matric card) | side_window |
-| stack_dryer | wash_and_dry_steps (wall signs) | |
+| stack_dryer | | |
 | wall_clock | | |
 | rubbish_bin | | |
 | fire_extinguisher | | |
@@ -28,6 +28,7 @@ Open `Master Scene.blend`. (`Master Scene - messy version.blend` is an earlier t
 | desk_lamp | | |
 | logo | | |
 | clothesline_mural | | |
+| wash_and_dry_steps (wall signs) | | |
 | Small props folder | | |
 
 The room and the placeholder boxes are inside `Master Scene.blend`.
