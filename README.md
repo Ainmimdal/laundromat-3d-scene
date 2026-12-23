@@ -4,12 +4,12 @@ Group project, made in Blender 5.3.1. Please use the same version, because savin
 
 ![Laundromat](Render/laundromat_scene_1_front.png)
 
-Open `Master Scene.blend`. It links to the item files, so keep the whole folder together.
+Open `Master Scene.blend`. (`Master Scene - messy version.blend` is an earlier try, kept for reference.) It links to the item files, so keep the whole folder together.
 
 | Folder | What goes in it |
 | --- | --- |
 | Imad, Sofea, Izzah | Each person's items, one .blend per item |
-| Imad/Small props | Socks, towels, receipts and other mess, one .blend per item |
+| Imad/Small props | Towels, cups and other small things people leave, one .blend per item |
 | Texture | All textures |
 | Images | Reference images |
 | Render | Renders |
