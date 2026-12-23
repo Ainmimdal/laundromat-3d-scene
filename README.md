@@ -9,6 +9,7 @@ Open `Master Scene.blend`. It links to the item files, so keep the whole folder 
 | Folder | What goes in it |
 | --- | --- |
 | Imad, Sofea, Izzah | Each person's items, one .blend per item |
+| Imad/Small props | Socks, towels, receipts and other mess, one .blend per item |
 | Texture | All textures |
 | Images | Reference images |
 | Render | Renders |
@@ -23,5 +24,9 @@ Git can't merge two versions of a .blend file, so only one person should edit a 
 - Pull before you start, and push when you finish.
 - Put each item in one collection named after the item, so it can be linked into `Master Scene.blend`.
 - Boxes in `Master Scene.blend` stand in for items that aren't modelled yet: green for Sofea, orange for Izzah.
+
+To try the room without the side window, tick `No side window` and untick `Side window` in the Outliner of `Master Scene.blend`.
+
+The floor and wall textures are from [Poly Haven](https://polyhaven.com) (CC0, free to use).
 
 Reference images belong to their makers and are here for study only.
