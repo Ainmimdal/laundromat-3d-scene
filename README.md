@@ -1,0 +1,27 @@
+# Laundromat 3D scene
+
+Group project, made in Blender 5.3.1. Please use the same version, because saving in an older one can lose data.
+
+![Laundromat](Render/laundromat_scene_1_front.png)
+
+Open `Master Scene.blend`. It links to the item files, so keep the whole folder together.
+
+| Folder | What goes in it |
+| --- | --- |
+| Imad, Sofea, Izzah | Each person's items, one .blend per item |
+| Texture | All textures |
+| Images | Reference images |
+| Render | Renders |
+| Scene | Empty for now |
+
+## Working together
+
+Git can't merge two versions of a .blend file, so only one person should edit a file at a time.
+
+- Edit only the files in your own folder.
+- Tell the others before you change `Master Scene.blend`.
+- Pull before you start, and push when you finish.
+- Put each item in one collection named after the item, so it can be linked into `Master Scene.blend`.
+- Boxes in `Master Scene.blend` stand in for items that aren't modelled yet: green for Sofea, orange for Izzah.
+
+Reference images belong to their makers and are here for study only.
