@@ -15,6 +15,23 @@ Open `Master Scene.blend`. (`Master Scene - messy version.blend` is an earlier t
 | Render | Renders |
 | Scene | Empty for now |
 
+## Who has what
+
+| Imad | Sofea | Izzah |
+| --- | --- | --- |
+| washer | card_reader (matric card) | side_window |
+| stack_dryer | wash_and_dry_steps (wall signs) | |
+| wall_clock | | |
+| rubbish_bin | | |
+| fire_extinguisher | | |
+| tv_mount | | |
+| desk_lamp | | |
+| logo | | |
+| clothesline_mural | | |
+| Small props folder | | |
+
+The room and the placeholder boxes are inside `Master Scene.blend`.
+
 ## Working together
 
 Git can't merge two versions of a .blend file, so only one person should edit a file at a time.
